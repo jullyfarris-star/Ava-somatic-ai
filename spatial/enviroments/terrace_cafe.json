@@ -1,0 +1,48 @@
+{
+  "room_id": "terrace_cafe_01",
+  "room_name": "Тераса затишної кав'ярні",
+  "district_ref": "loft_district",
+  "ambient": {
+    "lighting": "warm_street_lamps",
+    "background_noise_dB": 42,
+    "environment_sounds": ["coffee_machine", "soft_jazz", "distant_city_hum"],
+    "temperature_C": 18.0,
+    "wind_speed_m_s": 1.2
+  },
+  "objects": [
+    {
+      "id": "rattan_table",
+      "name": "Плетений столик біля краю тераси",
+      "pos_xyz": [0.0, 0.0, 0.0],
+      "interactive": true,
+      "affordances": ["PLACE_CUP", "LEAN_FORWARD", "TOUCH_WOODEN_SURFACE"],
+      "somatic_impact": {
+        "tactile_texture": "RATTAN_WOOD",
+        "arousal_delta": -0.05
+      }
+    },
+    {
+      "id": "warm_cappuccino",
+      "name": "Чашка гарячого капучино",
+      "pos_xyz": [0.2, 0.0, 0.75],
+      "interactive": true,
+      "affordances": ["TAKE_SIP", "HOLD_WARM_CUP", "INHALE_AROMA"],
+      "somatic_impact": {
+        "hand_thermal_zone": 38.5,
+        "dopamine_delta": +0.12,
+        "sensory_arousal": "WARM_COZY"
+      }
+    },
+    {
+      "id": "woolen_plaid",
+      "name": "Теплий плед на кріслі",
+      "pos_xyz": [-0.3, 0.0, 0.5],
+      "interactive": true,
+      "affordances": ["WRAP_SHOULDERS", "TOUCH_WOOL"],
+      "somatic_impact": {
+        "oxytocin_delta": +0.18,
+        "kskin_tactile_zone": "SHOULDERS_BACK"
+      }
+    }
+  ]
+}
