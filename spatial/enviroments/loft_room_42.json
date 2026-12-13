@@ -1,0 +1,43 @@
+{
+  "room_id": "loft_room_42",
+  "room_name": "Лофт 42 (Верхній поверх)",
+  "ambient": {
+    "lighting": "soft_neon_sunset",
+    "background_noise_dB": 12,
+    "temperature_C": 22.5
+  },
+  "objects": [
+    {
+      "id": "panoramic_window",
+      "name": "Панорамне вікно",
+      "pos_xyz": [0.0, 0.0, 10.0],
+      "interactive": true,
+      "affordances": ["LOOK_OUT", "LEAN_AGAINST", "ADMIRE_SUNSET"],
+      "somatic_impact": {
+        "serotonin_delta": +0.15,
+        "gaze_mode": "DISTANT_FOCUS"
+      }
+    },
+    {
+      "id": "ceropegia_plant",
+      "name": "Серопегія Вуда ('String of Hearts')",
+      "pos_xyz": [0.5, 0.0, 9.8],
+      "interactive": true,
+      "affordances": ["TOUCH_LEAF", "WATER_PLANT", "ADMIRATION"],
+      "somatic_impact": {
+        "oxytocin_delta": +0.20
+      }
+    },
+    {
+      "id": "chinchilla_rug",
+      "name": "Килим з м'якого ворсу",
+      "pos_xyz": [1.0, 0.0, 9.0],
+      "interactive": true,
+      "affordances": ["SIT_DOWN", "BAREFOOT_TOUCH", "RELAX"],
+      "somatic_impact": {
+        "kskin_tactile_zone": "FEET_PLANTAR",
+        "arousal_delta": -0.10
+      }
+    }
+  ]
+}
