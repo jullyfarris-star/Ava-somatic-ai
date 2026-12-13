@@ -1,0 +1,54 @@
+{
+  "room_id": "botanical_greenhouse",
+  "room_name": "Засклена оранжерея під зоряним небом",
+  "district": "greenhouse_district",
+  "ambient": {
+    "lighting": "bioluminescent_moss_and_starlight",
+    "background_noise_dB": 18,
+    "temperature_C": 21.0,
+    "wind_speed_m_s": 0.3,
+    "environment_sounds": ["waterfall_drip", "crickets_chirping", "glass_wind_chimes"]
+  },
+  "objects": [
+    {
+      "id": "bamboo_bench",
+      "name": "Бамбукова лавка біля струмка",
+      "pos_xyz": [0.0, 0.0, 1.2],
+      "affordances": ["SIT_TOGETHER", "LISTEN_TO_WATER", "TOUCH_BAMBOO"],
+      "somatic_impact": {
+        "serotonin_delta": 0.22,
+        "arousal_delta": -0.15
+      }
+    },
+    {
+      "id": "jasmine_bush",
+      "name": "Кущ квітучого нічного жасмину",
+      "pos_xyz": [0.8, 0.0, 2.0],
+      "affordances": ["INHALE_FRAGRANCE", "TOUCH_PETALS", "ADMIRE_FLOWERS"],
+      "somatic_impact": {
+        "oxytocin_delta": 0.25,
+        "sensory_arousal": "FLORAL_CALM"
+      }
+    },
+    {
+      "id": "observatory_telescope",
+      "name": "Старовинний бронзовий телескоп",
+      "pos_xyz": [-1.2, 0.0, 3.5],
+      "affordances": ["LOOK_AT_STARS", "ADJUST_LENS", "SHARE_CONSTELLATION"],
+      "somatic_impact": {
+        "dopamine_delta": 0.20,
+        "gaze_mode": "TELESCOPE_STARS"
+      }
+    },
+    {
+      "id": "warm_herbal_tea",
+      "name": "Чашка липового чаю з медом",
+      "pos_xyz": [0.1, 0.0, 1.25],
+      "affordances": ["TAKE_SIP", "WARM_HANDS", "SMILE"],
+      "somatic_impact": {
+        "hand_thermal_zone": 37.8,
+        "oxytocin_delta": 0.15
+      }
+    }
+  ]
+}
